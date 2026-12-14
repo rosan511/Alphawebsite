@@ -891,3 +891,4 @@ table.payroll__side { padding: 0; margin: clamp(1rem, 0.8rem + 1vw, 1.5rem) clam
 	.payroll__main dl div { flex-wrap: wrap; }
 }
 .taxcalc__pair--end { align-items: end; }
+.taxcalc__pair--end .field__hint { margin-top: -4px; font-size: 0.82rem; }

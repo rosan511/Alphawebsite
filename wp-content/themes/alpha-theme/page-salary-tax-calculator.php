@@ -35,11 +35,13 @@ while ( have_posts() ) :
 					<p class="taxcalc__hint"><?php esc_html_e( 'Gross pay: basic salary plus allowances, before anything is deducted.', 'alpha' ); ?></p>
 					<div class="taxcalc__pair taxcalc__pair--end">
 						<div class="field">
-							<label for="tc-bonus"><?php esc_html_e( 'Dashain bonus and other yearly payments', 'alpha' ); ?> <span class="muted"><?php esc_html_e( '(optional, per year)', 'alpha' ); ?></span></label>
+							<label for="tc-bonus"><?php esc_html_e( 'Dashain bonus and other yearly payments', 'alpha' ); ?></label>
+							<small class="field__hint"><?php esc_html_e( '(optional, per year)', 'alpha' ); ?></small>
 							<div class="money"><span>Rs</span><input id="tc-bonus" name="bonus" inputmode="numeric" autocomplete="off" placeholder="0"></div>
 						</div>
 						<div class="field" data-period="12">
-							<label for="tc-months"><?php esc_html_e( 'Months paid this year', 'alpha' ); ?> <span class="muted"><?php esc_html_e( '(less than 12 if you joined or left during the year)', 'alpha' ); ?></span></label>
+							<label for="tc-months"><?php esc_html_e( 'Months paid this year', 'alpha' ); ?></label>
+							<small class="field__hint"><?php esc_html_e( '(less than 12 if you joined or left during the year)', 'alpha' ); ?></small>
 							<select id="tc-months" name="months"><option value="12">12</option><option value="11">11</option><option value="10">10</option><option value="9">9</option><option value="8">8</option><option value="7">7</option><option value="6">6</option><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select>
 						</div>
 					</div>

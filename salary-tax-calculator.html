@@ -95,11 +95,13 @@ body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: 
 					<p class="taxcalc__hint">Gross pay: basic salary plus allowances, before anything is deducted.</p>
 					<div class="taxcalc__pair taxcalc__pair--end">
 						<div class="field">
-							<label for="tc-bonus">Dashain bonus and other yearly payments <span class="muted">(optional, per year)</span></label>
+							<label for="tc-bonus">Dashain bonus and other yearly payments</label>
+							<small class="field__hint">(optional, per year)</small>
 							<div class="money"><span>Rs</span><input id="tc-bonus" name="bonus" inputmode="numeric" autocomplete="off" placeholder="0"></div>
 						</div>
 						<div class="field" data-period="12">
-							<label for="tc-months">Months paid this year <span class="muted">(less than 12 if you joined or left during the year)</span></label>
+							<label for="tc-months">Months paid this year</label>
+							<small class="field__hint">(less than 12 if you joined or left during the year)</small>
 							<select id="tc-months" name="months"><option value="12">12</option><option value="11">11</option><option value="10">10</option><option value="9">9</option><option value="8">8</option><option value="7">7</option><option value="6">6</option><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select>
 						</div>
 					</div>
