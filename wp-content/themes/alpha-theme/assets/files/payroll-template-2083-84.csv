@@ -1,0 +1,4 @@
+﻿Employee name,Monthly gross salary,Monthly basic salary (SSF),Fund (SSF / PF / None),Employee PF + CIT a month (PF),Employer PF a month (PF),Extra CIT a month (SSF),Bonus a year,Months paid (1-12),"Woman, salary only income (Yes/No)",Life insurance a year,Health insurance a year,House insurance a year,Children's tuition fees a year,Remote area (A/B/C/D/E)
+Example: Sita Sharma,85000,50000,SSF,,,2000,85000,12,Yes,25000,15000,,,
+Example: Ram Thapa,120000,,PF,12000,12000,,120000,12,No,40000,20000,5000,60000,
+Example: Hari Rai,45000,,None,,,,45000,6,No,,,,,C

@@ -1,0 +1,14 @@
+/*
+Theme Name:   Alpha Financial Solutions
+Theme URI:    https://alphasolutions.com.np/
+Author:       Alpha Financial Solutions & IT Services Pvt. Ltd.
+Description:  Custom corporate theme for Alpha Financial Solutions & IT Services Pvt. Ltd. Works with the companion plugin "Alpha Core" (services, projects, team, notices, testimonials, inquiries).
+Version: 1.4.1
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+License:      Proprietary
+Text Domain:  alpha
+*/
+
+/* The real styles live in assets/css/main.css (enqueued in inc/enqueue.php). */
