@@ -5,7 +5,7 @@ The live site is not touched from this repository.
 
 | Folder | What it is |
 |---|---|
-| `docs/` | Static snapshot of the site, served by GitHub Pages as the staging preview (noindex, robots.txt disallows all) |
+| Root (`index.html`, `assets/`, `downloads/`, other `.html`) | Static snapshot of the site, served by GitHub Pages from the repo root as the staging preview (noindex, robots.txt disallows all) |
 | `wp-content/themes/alpha-theme/` | WordPress theme source (v1.4.1) |
 | `wp-content/plugins/alpha-core/` | Companion plugin (content types, forms, starter content) |
 | `dist/` | Ready-to-upload ZIPs of the theme and plugin |
